@@ -1,0 +1,42 @@
+GRADE 11 - COMPUTER PROGRAMMING 1
+2nd Quarter Summative Exam S.Y 2025 - 2026
+
+NAME:	 Glen Heinz G. Alcantara		             				SCORE:		
+TEACHER: 									DATE:			
+
+General Instruction: Read each instruction carefully. Answer the following questions diligently and write legibly
+
+I.  Read each statement carefully. Identify the correct part of a website being described. Write your answer clearly on the space provided.                                                                                                                                 		    (10 points)  
+
+Logos_1. A unique symbol or design adopted by an organization to identify its products, uniforms, or services.
+Page-sized Image_2. Large images often used in banners that capture attention and make a huge impact on user engagement.
+Navigation Bar_3. A clickable element such as a navigation menu or banner that allows users to move easily within a website.
+Navicon_4. A compact icon, often used in mobile apps like Facebook, that hides the navigation until tapped.
+_____________5. This type of navigation trend allows users to preview categories with submenus, such as “Tops → Blouses/Shirts/Tank tops.”
+Contact Us_6. Buttons on a website that link directly to the social media profiles of the company or owner.
+Widgets_7. A part of the site that often includes “About Us,” “Contact Us,” “Privacy Policy,” and other important links, usually found at the bottom of a webpage.
+About Us_8. A webpage that serves as a self-portrait of a business, reflecting its purpose, personality, and information about its owners or employees.
+Terms of Service_9. A page that contains rules and conditions by which users must agree to abide in order to use a service.
+Site Map_10. A structured model of a website’s content that helps users navigate and find the information they need, either visually or textually.
+
+II. Answer the following questions in complete sentences. Enumerate the required number of items and provide a brief explanation for each. Be clear and specific. Each item is worth 2 points: 1 point for correct enumeration and 1 point for correct explanation.                                                                                                                        (20 points)  
+
+1. Enumerate 3 elements commonly found in the website header and briefly explain their functions.
+2. Enumerate 3 types of navigation styles (e.g., navicon, sidebar, etc.) and explain how they help users explore a website.
+3. List 3 types of content (e.g., infographics, videos, etc.) that improve user engagement, and explain why each is effective.
+4. Enumerate 2 important sections usually found in the footer and explain their importance for the website.
+5. Enumerate 2 policies or documents often included in a website and explain their purpose.
+
+
+1. Page-sized Image
+Logos - Symbol used as identification for an organization’s products or services.
+
+
+
+2. Navicon - It’s more compact and clearer than a sidebar to help users in a much better and less linear way, while giving more space to the website.
+Sidebar - A navigation bar that is at the side of your screen, listing clickable links that help users explore the contents of the website.
+
+3. 
+
+4. Widgets are important because they contain information about the purposes, history, and links in a website.
+
